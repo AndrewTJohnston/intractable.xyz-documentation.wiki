@@ -2,6 +2,6 @@ Welcome to the intractable.xyz-documentation wiki!
 
 Here's how this is structured:
 
-# Something One
-# Something Two
+1. Something One
+2. Something Two
 
